@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<manifest>
+  <default revision="master" sync-j="4" clone-depth="1" fetch="true"/>
+  <project name="openembedded/bitbake" path="bitbake" revision="6e260eb6ab1631607ea414d9ff8ede1155faa5d9" remote="github" upstream="refs/heads/2.18"/>
+  <project name="qualcomm-linux/meta-ai" path="meta-ai" revision="bce38c1cc055a3348ff4d9ea0f35d11e2fbeb7fc" remote="github" upstream="refs/heads/wrynose"/>
+  <project name="meta-arm" path="meta-arm" revision="673e8d7c5dcd14de58092eb73e6ecc5eee5c1735" remote="yocto" upstream="refs/heads/wrynose"/>
+  <project name="AudioReach/meta-audioreach" path="meta-audioreach" revision="e110aad912899bff56cf23d4a07bd781cdd6318a" remote="github" upstream="refs/heads/wrynose"/>
+  <project name="meta-dpdk" path="meta-dpdk" revision="55e73738317abb3c536b3247b9eda44ce42f660b" remote="yocto" upstream="refs/heads/wrynose"/>
+  <project name="meta-lts-mixins" path="meta-lts-mixins" revision="fcfc28dc7b71da5de548d1069a422a682afd2c1e" remote="yocto" upstream="refs/heads/wrynose/linux-firmware"/>
+  <project name="qualcomm-linux/meta-lts-mixins" path="meta-lts-mixins-connectivity" revision="77a32a0dac7c29d4699e630599a841fe66b396e7" remote="github" upstream="refs/heads/wrynose/connectivity"/>
+  <project name="openembedded/meta-openembedded" path="meta-openembedded" revision="e720cf76b3437f106682805e21e9dfcd0558d6ea" remote="github" upstream="refs/heads/wrynose"/>
+  <project name="qualcomm-linux/meta-qcom" path="meta-qcom" revision="6495e805af873e408145db1538a67dcd950b1c55" remote="github" upstream="refs/heads/wrynose"/>
+  <project name="qualcomm-linux/meta-qcom-distro" path="meta-qcom-distro" revision="9a711c8d01eda8a24e52534f3019b508dc028138" remote="github" upstream="refs/heads/wrynose"/>
+  <project name="meta-security" path="meta-security" revision="3b3a25cf5d2dc252815b182daa0dbd6c9fb65d91" remote="yocto" upstream="refs/heads/wrynose"/>
+  <project name="meta-selinux" path="meta-selinux" revision="83b742346d5aac41ad9a7a5cb07c3a698e89eb11" remote="yocto" upstream="refs/heads/wrynose"/>
+  <project name="uptane/meta-updater" path="meta-updater" revision="748e8c13a524d3f67d09a31d2897910b1146a2c5" remote="github" upstream="refs/heads/wrynose"/>
+  <project name="meta-virtualization" path="meta-virtualization" revision="0378ae12622bb478c354d0a0bc428394ec77ca9d" remote="yocto" upstream="refs/heads/wrynose"/>
+  <project name="yoctoproject/meta-yocto" path="meta-yocto" revision="e941c69844c28fc40c4f149251f7281207525abe" remote="github" upstream="refs/heads/wrynose"/>
+  <project name="openembedded/openembedded-core" path="oe-core" revision="16a03ed6c2db2fa1d7edac4f288a74958a00eb9f" remote="github" upstream="refs/heads/wrynose"/>
+  <project name="qualcomm-linux/meta-qcom-releases" path="meta-qcom-releases" revision="4c1e472a6befde2e1e64f1017737ee0837802d93" remote="github" upstream="refs/heads/wrynose" >
+    <linkfile dest="setup-environment" src="setup-environment"/>
+  </project>
+  <remote name="github" fetch="https://github.com/"/>
+  <remote name="yocto" fetch="https://git.yoctoproject.org/"/>
+</manifest>
